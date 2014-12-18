@@ -20,5 +20,5 @@ No. As mentioned above, TrifleJS is a wrapper for Internet Explorer. Since Inter
 
 Yep thats what the mono project does. However the mono project runs either Webkit or Gecko as its rendering engine for the [WebBrowser Control](http://www.mono-project.com/docs/gui/winforms/webbrowser/) in Linux and OSX systems.
 
-
+Wishing it to work in Linux/OSX is not going to make it any more likely to happen. If you are concerned about the cost of running your own windows infrastructure for this there are some [good news in the horizon](http://azure.microsoft.com/blog/2014/10/15/new-windows-server-containers-and-azure-support-for-docker/) with Docker support for Windows Server.
 
