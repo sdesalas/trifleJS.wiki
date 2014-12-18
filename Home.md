@@ -14,11 +14,9 @@ TrifleJS breaks this tradition by using the name for a well-known english desser
 
 ### Isn't it a bit pointless now that IE is losing so much market share?
 
-Perhaps. Certainly a good question. The authors believe Microsoft is too deeply committed to ditch IE altogether, and they have the resources to throw at it even in the face of such adversity.
+Perhaps. Certainly a good question. The authors believe Microsoft is too deeply committed to ditch IE altogether, and that they have the resources to throw at it even in the face of such adversity.
 
-And while mobile sales flourish, the corporate world is still very much dominated by Internet Explorer. 
-
-Besides, you are here reading this aren't you?
+Wile mobile sales flourish, the corporate world is still very much dominated by Internet Explorer. Besides, you are here reading this aren't you?
 
 ### Are you planning to suport Linux/OSX?
 
