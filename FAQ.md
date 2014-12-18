@@ -8,7 +8,7 @@ To translate in plain english: TrifleJS is *not* a self-contained browser, but w
 
 There is a bit of a tradition in PhantomJS ecosystem to use names derived from other-worldy entities, the pun here is that you are running a 'phantom' (non-corporeal) browser. This has given rise to names such as CasperJS, SlimerJS (after Ghostbusters), Wraith, GhostDriver etc etc.
 
-TrifleJS breaks this tradition by using the name for a well-known english dessert. Why? Basically when starting the project the main developer (Steven de Salas) couldnt think of a name along those lines for the project that hadnt been taken already, and he used a variation of the IE rendering engine (Trident) to create a name. Thus TrifleJS derives from Trident.
+TrifleJS breaks this tradition by using the name for a well-known english dessert. Why? Basically when starting the project the main developer (Steven de Salas) couldnt think of a name along those lines that hadnt been taken already, and he used a variation of the IE rendering engine (Trident) to create a name. Thus TrifleJS derives from Trident.
 
 ### Are you planning to suport Linux/OSX?
 
