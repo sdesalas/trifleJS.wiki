@@ -1,0 +1,22 @@
+### What?!.. headless Internet Explorer.. are you for real?
+
+Yep, TrifleJS is a wrapper over the [.NET WebBrowser Control](http://msdn.microsoft.com/en-us/library/w290k23d(v=vs.85).aspx) which uses the underlying Windows OLE API framework to control an instance of Internet Explorer (minus the GUI). 
+
+To translate in plain english: TrifleJS is *not* a self-contained browser, but will be controlling whatever version of IE you have installed in your computer, a bit like WebDriver but without showing anything on screen other the command line (which makes it a bit faster). 
+
+### Why the name TrifleJS?
+
+There is a bit of a tradition in PhantomJS ecosystem to use names derived from other-worldy entities, the pun here is that you are running a 'phantom' (non-corporeal) browser. This has given rise to names such as CasperJS, SlimerJS (after Ghostbusters), Wraith, GhostDriver etc etc.
+
+TrifleJS breaks this tradition by using the name for a well-known english dessert. Why? Basically when starting the project the main developer (Steven de Salas) couldnt think of a name along those lines for the project that hadnt been taken already, and he used a variation of the IE rendering engine (Trident) to create a name. Thus TrifleJS derives from Trident.
+
+### Are you planning to suport Linux/OSX?
+
+No. As mentioned above, TrifleJS is a wrapper for Internet Explorer. Since Internet Explorer is not available for Linux and OSX there is no way it will work on those systems. 
+
+### I thought the [mono project](http://www.mono-project.com/) made it possible to run .NET project in Linux/OSX?
+
+Yep thats what the mono project does. However the mono project runs either Webkit or Gecko as its rendering engine for the [WebBrowser Control](http://www.mono-project.com/docs/gui/winforms/webbrowser/) in Linux and OSX systems.
+
+
+
