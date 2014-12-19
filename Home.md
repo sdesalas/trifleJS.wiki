@@ -60,4 +60,4 @@ To use it (windows only):
 4. Type `Build.Trifle.bat` and press return.
 5. The output will appear as `TrifleJS.Latest.zip` in the `Build\Binary` subfolder.
 
-The build uses `ILMerge` to do away with the DLL file dependencies (Except Noesis.Javascript.dll which contains the V8 engine), please be patient as the process takes a couple of minutes.
+Please be patient as the process takes a couple of minutes.
