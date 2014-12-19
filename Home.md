@@ -2,7 +2,7 @@
 
 ### What?!.. headless Internet Explorer.. are you for real?
 
-Yep, TrifleJS is a wrapper over the [.NET WebBrowser Control](http://msdn.microsoft.com/en-us/library/w290k23d(v=vs.85).aspx) which uses the underlying Windows COM API to control an instance of Internet Explorer (minus the GUI). 
+Yep, TrifleJS is a wrapper over the [.NET WebBrowser Control](http://msdn.microsoft.com/en-us/library/w290k23d(v=vs.85).aspx) which uses the underlying Windows COM API to control a window-less instance of Internet Explorer. 
 
 To translate in plain english: TrifleJS is *not* a self-contained browser, but will be controlling whatever version of IE you have installed in your computer, a bit like WebDriver but without showing anything on screen other the command line (which makes it a bit faster). 
 
@@ -14,9 +14,9 @@ TrifleJS breaks this tradition by using the name for a well-known english desser
 
 ### Isn't it a bit pointless now that IE is losing so much market share?
 
-Perhaps. Certainly a good question. In our opinion Microsoft is too deeply committed to ditch IE altogether, and they have the resources to throw at it even in the face of such adversity.
+Perhaps. Certainly a good question. If Microsoft decides to ditch IE the whole project *will* become pointless. But in our opinion Microsoft is too deeply committed to ditch IE altogether, and they have the resources to throw at it even in the face of such adversity.
 
-While mobile sales are altering the personal browser market, the corporate desktop world is still very much dominated by Internet Explorer. Besides, there is a lot of promise in the concept behind TrifleJS. The fact that it can support IE Emulation means you can test several versions of Internet Explorer with the one package. Also, while testers using PhantomJS and SlimerJS are stuck with one browser version, TrifleJS uses the version of IE already installed on the computer, which gets updated over time.
+While flourishing mobile sales are altering the personal browser market in favor of Webkit, the corporate desktop world is still very much dominated by Internet Explorer. Besides, TrifleJS has the potential to become even more useful than PhantomJS and SlimerJS. The fact that it can support IE Emulation means you can test all recent versions of IE with the one package. Also, while testers using PhantomJS and SlimerJS are stuck with one (outdated) browser version, TrifleJS uses the version of IE already installed on the computer, which gets updated over time.
 
 And you are here reading this aren't you? That's bound to count for something..
 
@@ -42,5 +42,22 @@ Yes, eventually. CasperJS support is scheduled for v0.8.
 
 Eventually (and with the proviso that node.js is hosted in a Windows environment) but not until somebody creates an npm package and ports it over. TrifleJS runs JavaScript in a separate V8 context so the same problems will apply as when using PhantomJS inside node.
 
+### Thats all great but I'm a total noob, how do I get started?
 
+You are probably better off waiting until the `v0.9` release is out. 
 
+At the moment the project is in beta and there will be too many bugs to be able to tell which ones are genuine and which ones are due to your lack of knowledge. I would suggest that in the meantime you become familiar with PhantomJS or SlimerJS, as they those projects are far better documented and the lessons learnt will give you the background necessary to pick up TrifleJS without a steep learning curve.
+
+### I dont like downloading *.exe files, how do I build my own?
+
+TrifleJS comes packaged with a very simple build system. It only requires .NET 3.5 installed on your computer, this will generally come pre-installed in most Windows 7 machines.
+
+To use it (windows only):
+
+1. Download the whole project from github.
+2. Open the command line `cmd.exe`
+3. Navigate to the `Build` folder at the root of the project
+4. Type `Build.Trifle.bat` and press return.
+5. The output will appear as `TrifleJS.Latest.zip` in the `Build\Binary` subfolder.
+
+The build uses `ILMerge` to do away with the DLL file dependencies (Except Noesis.Javascript.dll which contains the V8 engine), please be patient as the process takes a couple of minutes.
