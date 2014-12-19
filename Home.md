@@ -44,9 +44,9 @@ Eventually (and with the proviso that node.js is hosted in a Windows environment
 
 ### Thats all great but I'm a total noob, how do I get started?
 
-You are probably better off waiting until the `v0.9` release is out. 
+You are probably better off waiting until the `v0.9` release is out. At the moment the project is in beta and there will be too many bugs to be able to tell which ones are genuine and which ones are due to your lack of knowledge. 
 
-At the moment the project is in beta and there will be too many bugs to be able to tell which ones are genuine and which ones are due to your lack of knowledge. I would suggest that in the meantime you become familiar with [PhantomJS](http://phantomjs.org) or [SlimerJS](http://slimerjs.org), those projects are far better documented and the lessons learnt will give you the background necessary to pick up TrifleJS without a steep learning curve.
+I would suggest that in the meantime you become familiar with [PhantomJS](http://phantomjs.org) or [SlimerJS](http://slimerjs.org), those projects are far better documented and the lessons learnt will give you the background necessary to pick up TrifleJS without a steep learning curve.
 
 ### I dont like downloading *.exe files, how do I build my own?
 
