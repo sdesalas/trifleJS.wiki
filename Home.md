@@ -24,7 +24,7 @@ And you are here reading this aren't you? That's bound to count for something..
 
 No. As mentioned above, TrifleJS is a wrapper for Internet Explorer. Since Internet Explorer is not available for Linux and OSX there is no way it will work on those systems. 
 
-### I thought the [mono project](http://www.mono-project.com/) made it possible to run .NET project in Linux/OSX?
+### I thought the [mono project](http://www.mono-project.com/) made it possible to run .NET projects in Linux/OSX?
 
 Yep thats what the mono project does. However the mono project runs either Webkit or Gecko as its rendering engine for the [WebBrowser Control](http://www.mono-project.com/docs/gui/winforms/webbrowser/) in Linux and OSX systems. Besides there are quite a few calls made directly to windows APIs that will not exist in Linux.
 
