@@ -36,7 +36,7 @@ The main developer had twin babies and family commitments have taken precedence 
 
 ### How can I speed things up?
 
-You can keep checking the latest versions and notify [any issues that you encounter](https://github.com/sdesalas/trifleJS/issues). If you are brave enough to dive into the C# code you can also suggest changes by using [pull requests](https://help.github.com/articles/using-pull-requests/).
+You can keep checking the latest versions and notify any [issues](https://github.com/sdesalas/trifleJS/issues) that you encounter. If you are brave enough to dive into the C# code you can also suggest changes by using [pull requests](https://help.github.com/articles/using-pull-requests/).
 
 ### How do I know what features I can use?
 
