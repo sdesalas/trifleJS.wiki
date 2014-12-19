@@ -42,7 +42,7 @@ You can keep checking the latest versions and notify [any issues that you encoun
 
 Status for different features is shown [triflejs.org](http://triflejs.org/#post-112) using RAG (Red-Amber-Green) notation.
 
-New features are usually announced in the [twitter page](http://twitter.com/triflejs).
+New features are usually announced in the [twitter page](http://twitter.com/triflejs) or noted as messages for [each commit](https://github.com/sdesalas/trifleJS/commits/master).
 
 ### Will I be able to use CasperJS to run tests?
 
