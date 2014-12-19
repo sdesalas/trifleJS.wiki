@@ -34,6 +34,10 @@ Wishing it to work in Linux/OSX is not going to make it any more likely to happe
 
 The main developer had twin babies and family commitments have taken precedence over personal hobby projects.
 
+### How can I speed things up?
+
+You can keep testing the latest versions and notify [any issues that you encounter](https://github.com/sdesalas/trifleJS/issues).
+
 ### Will I be able to use CasperJS to run tests?
 
 Yes, eventually. CasperJS support is scheduled for v0.8.
