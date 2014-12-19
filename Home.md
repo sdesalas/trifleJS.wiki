@@ -50,7 +50,7 @@ At the moment the project is in beta and there will be too many bugs to be able 
 
 ### I dont like downloading *.exe files, how do I build my own?
 
-TrifleJS comes with a very simple build system. You dont need Visual Studio. It only requires .NET 3.5 installed on your computer, this will generally come pre-installed in most Windows 7 machines.
+TrifleJS comes with a simple build system based on `MSBuild` so you dont need Visual Studio installed unless you want to make changes. To build your own binary you only require .NET 3.5 installed on your computer, this will generally come pre-installed in most Windows 7 machines.
 
 To use it (windows only):
 
