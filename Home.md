@@ -40,7 +40,7 @@ You can keep checking the latest versions and notify [any issues that you encoun
 
 ### How do I know what features I can use?
 
-The API status for different features is shown triflejs.org using RAG (Red-Amber-Green) notation.
+Status for different features is shown [triflejs.org](http://triflejs.org) using RAG (Red-Amber-Green) notation.
 
 New features are usually announced in the [twitter page](http://twitter.com/triflejs).
 
