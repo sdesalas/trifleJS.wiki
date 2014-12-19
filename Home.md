@@ -16,7 +16,7 @@ TrifleJS breaks this tradition by using the name for a well-known english desser
 
 Perhaps. Certainly a good question. If Microsoft decides to ditch IE the whole project *will* become pointless. But in our opinion Microsoft is too deeply committed to ditch IE altogether, and they have the resources to throw at it even in the face of such adversity.
 
-While flourishing mobile sales are altering the personal browser market in favor of Webkit, the corporate desktop world is still very much dominated by Internet Explorer. Besides, TrifleJS has the potential to become even more useful than PhantomJS and SlimerJS. The fact that it can support IE Emulation means you can test all recent versions of IE with the one package. Also, while testers using PhantomJS and SlimerJS are stuck with one (outdated) browser version, TrifleJS uses the version of IE already installed on the computer, which gets updated over time.
+While mobile sales are altering the personal browser market in favor of Webkit, the corporate desktop world is still dominated by Internet Explorer. Besides, TrifleJS has the potential to become even more useful than PhantomJS and SlimerJS. The fact that it can support IE Emulation means you can test all recent versions of IE with the one package. Also, while testers using PhantomJS and SlimerJS are stuck with one (outdated) browser version, TrifleJS uses the version of IE already installed on the computer, which gets updated over time.
 
 And you are here reading this aren't you? That's bound to count for something..
 
