@@ -50,7 +50,7 @@ TrifleJS uses the [Javascript.NET](http://javascriptdotnet.codeplex.com/) projec
 
 See following [release notes](http://v8.googlecode.com/svn/tags/3.11.6.2/ChangeLog). This version is dated 24 May 2012. There are no plans to update to a newer V8 engine at present.
 
-### Internet Explorer has a different JavaScript engine to V8, how can you be running IE with the V8 engine?
+### Internet Explorer has a different JavaScript engine, how can you be running IE with the V8 engine?
 
 Internet Explorer runs as a compartmentalised process. 
 
