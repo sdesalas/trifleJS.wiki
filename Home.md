@@ -44,18 +44,6 @@ Status for different features is shown [triflejs.org](http://triflejs.org/#post-
 
 New features are usually announced in the [twitter page](http://twitter.com/triflejs) or noted as messages for [each commit](https://github.com/sdesalas/trifleJS/commits/master).
 
-### Which version of the V8 engine does TrifleJS use?
-
-TrifleJS uses the [Javascript.NET](http://javascriptdotnet.codeplex.com/) project, which in turn bundles the Javascript V8 engine at version [`3.11.6.2`](http://v8.googlecode.com/svn/tags/3.11.6.2/).
-
-See following [release notes](http://v8.googlecode.com/svn/tags/3.11.6.2/ChangeLog). This version is dated 24 May 2012. There are no plans to update to a newer V8 engine at present.
-
-### Internet Explorer has a different JavaScript engine, how can you be running IE with the V8 engine?
-
-Internet Explorer runs as a compartmentalised process. 
-
-Your scripts will be executed in the V8 engine which in turn controls all running instances of Internet Explorer. You can execute JavaScript inside any those instances by using `page.evaluate(function)`. Any function called in this way will be executed inside an individual page and return results to the main V8 context.
-
 ### Will I be able to use CasperJS to run tests?
 
 Yes, eventually. CasperJS support is scheduled for v0.8.
@@ -85,3 +73,15 @@ The steps are as follows:
 5. The output will appear as `TrifleJS.Latest.zip` in the `Build\Binary` subfolder.
 
 Please be patient as the process takes a couple of minutes.
+
+### Which version of the V8 engine does TrifleJS use?
+
+TrifleJS uses the [Javascript.NET](http://javascriptdotnet.codeplex.com/) project, which in turn bundles the Javascript V8 engine at version [`3.11.6.2`](http://v8.googlecode.com/svn/tags/3.11.6.2/).
+
+See following [release notes](http://v8.googlecode.com/svn/tags/3.11.6.2/ChangeLog). This version is dated 24 May 2012. There are no plans to update to a newer V8 engine at present.
+
+### Internet Explorer has a different JavaScript engine, how can you be running IE with the V8 engine?
+
+Internet Explorer runs as a compartmentalised process. 
+
+Your scripts will be executed in the V8 engine which in turn controls all running instances of Internet Explorer. You can execute JavaScript inside any those instances by using `page.evaluate(function)`. Any function called in this way will be executed inside an individual page and return results to the main V8 context.
