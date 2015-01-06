@@ -50,6 +50,12 @@ TrifleJS uses the [Javascript.NET](http://javascriptdotnet.codeplex.com/) projec
 
 See following [release notes](http://v8.googlecode.com/svn/tags/3.11.6.2/ChangeLog). This version is dated 24 May 2012. There are no plans to update to a newer V8 engine at present.
 
+### Internet Explorer and V8 are different JavaScript engines, how can you be running IE with the V8 engine?
+
+Internet Explorer runs as a compartmentalised sub process. 
+
+Your scripts will be executed in the V8 engine which in turn controls all running instances of Internet Explorer. You can execute JavaScript inside any those instances by using page.evaluate(function). Any function called in this way will be executed inside an individual page and return results to the main V8 context.
+
 ### Will I be able to use CasperJS to run tests?
 
 Yes, eventually. CasperJS support is scheduled for v0.8.
