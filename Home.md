@@ -48,6 +48,8 @@ New features are usually announced in the [twitter page](http://twitter.com/trif
 
 TrifleJS uses the [Javascript.NET](http://javascriptdotnet.codeplex.com/) project, which in turn bundles the Javascript V8 engine at version [`3.11.6.2`](http://v8.googlecode.com/svn/tags/3.11.6.2/).
 
+See following [release notes](http://v8.googlecode.com/svn/tags/3.11.6.2/ChangeLog). This version is dated 24 May 2012. There are no plans to update to a newer V8 engine at present.
+
 ### Will I be able to use CasperJS to run tests?
 
 Yes, eventually. CasperJS support is scheduled for v0.8.
