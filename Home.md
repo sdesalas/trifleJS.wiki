@@ -44,6 +44,10 @@ Status for different features is shown [triflejs.org](http://triflejs.org/#post-
 
 New features are usually announced in the [twitter page](http://twitter.com/triflejs) or noted as messages for [each commit](https://github.com/sdesalas/trifleJS/commits/master).
 
+### Which version of the V8 engine does TrifleJS use?
+
+TrifleJS uses the [Javascript.NET](http://javascriptdotnet.codeplex.com/) project, which in turn bundles V8 at version `3.11.6.2`.
+
 ### Will I be able to use CasperJS to run tests?
 
 Yes, eventually. CasperJS support is scheduled for v0.8.
