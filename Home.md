@@ -4,7 +4,7 @@
 
 Yep, TrifleJS is a wrapper over the [.NET WebBrowser Control](http://msdn.microsoft.com/en-us/library/w290k23d(v=vs.85).aspx) which uses the underlying Windows COM API to control a window-less instance of Internet Explorer. 
 
-To translate in plain english: TrifleJS is *not* a self-contained browser, but will be controlling whatever version of IE you have installed in your computer, a bit like WebDriver but without showing anything on screen other the command line (which makes it a bit faster). 
+To translate in plain english: TrifleJS is *not* a self-contained browser, but will be controlling whatever version of IE you have installed in your computer, a bit like WebDriver but without showing anything on screen other the command line. 
 
 ### Why the name?
 
