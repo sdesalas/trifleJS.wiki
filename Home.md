@@ -50,7 +50,7 @@ Yes, eventually. CasperJS support is scheduled for v0.8.
 
 ### Will I be able to use TrifleJS inside Node.js?
 
-Eventually (and with the proviso that node.js is hosted in a Windows environment) but not until somebody creates an npm package and ports it over. TrifleJS runs JavaScript in a separate V8 context so the same problems will apply as when using PhantomJS inside node.
+Eventually (and with the proviso that node.js is hosted in a Windows environment) but not until somebody creates an npm package and ports it over. TrifleJS runs JavaScript in a separate V8 context so the same problems will apply as when using PhantomJS inside node (however the [Edge project](https://github.com/tjanczuk/edge) may make it possible to integrate these two into the same V8 context).
 
 ### Thats all great but I'm a total noob, how do I get started?
 
