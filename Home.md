@@ -52,7 +52,7 @@ Yes, eventually. CasperJS support is scheduled for v0.8.
 
 Eventually (and with the proviso that node.js is hosted in a Windows environment) but not until somebody creates an npm package and ports it over. 
 
-Note that TrifleJS runs JavaScript in a **separate V8 context** so the same problems will apply as when using PhantomJS inside node (the [Edge project](https://github.com/tjanczuk/edge) may make it possible to integrate these two into the same V8 context).
+Note that TrifleJS runs JavaScript in a **separate V8 context** so the same problems will apply as when using PhantomJS inside node (the [Edge project](https://github.com/tjanczuk/edge) may make it possible to integrate these two into the same V8 context - so you can refer to closure and global variables).
 
 ### Thats all great but I'm a total noob, how do I get started?
 
