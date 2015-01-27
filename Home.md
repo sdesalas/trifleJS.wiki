@@ -30,7 +30,7 @@ Correct, however the mono project runs either Webkit or Gecko as its rendering e
 
 If you are concerned about the cost of running your own windows infrastructure there are some [good news in the horizon](http://azure.microsoft.com/blog/2014/10/15/new-windows-server-containers-and-azure-support-for-docker/) with virtual container technology (Docker) coming to Windows Server.
 
-### I think IE has just been open-sourced, does that change your plans to support for Linux/OSX?
+### I think IE has just been open-sourced, does that change your plans to support Linux/OSX?
 
 Internet Explorer has not been open-sourced, the [.NET Framework has](https://github.com/Microsoft/referencesource). And the answer is still no.
 
