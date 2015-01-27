@@ -30,6 +30,12 @@ Correct, however the mono project runs either Webkit or Gecko as its rendering e
 
 If you are concerned about the cost of running your own windows infrastructure there are some [good news in the horizon](http://azure.microsoft.com/blog/2014/10/15/new-windows-server-containers-and-azure-support-for-docker/) with virtual container technology (Docker) coming to Windows Server.
 
+### I think IE has just been open-sourced, does that change your plans to support for Linux/OSX?
+
+No. Internet Explorer has not been open-sourced, the .NET Framework has. And before you ask again: No this is not going to make it any more likely that TrifleJS will work on Linux/OSX.
+
+The fact the .NET framework has been open-sourced *does* provide a benefit to TrifleJS in that it makes it *easier to understand* how the WebBrowser object works under the hood. But its does not magically change things overnight.
+
 ### Why is it taking so long?
 
 The main developer had twin babies and family commitments have taken precedence over personal hobby projects.
