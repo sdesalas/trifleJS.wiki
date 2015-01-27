@@ -32,7 +32,7 @@ If you are concerned about the cost of running your own windows infrastructure t
 
 ### I think IE has just been open-sourced, does that change your plans to support for Linux/OSX?
 
-No. Internet Explorer has not been open-sourced, the [.NET Framework has](https://github.com/Microsoft/referencesource). And before you ask again: this is not going to make it any more likely that TrifleJS will work on Linux/OSX.
+No. Internet Explorer has not been open-sourced, the [.NET Framework has](https://github.com/Microsoft/referencesource). 
 
 The fact the .NET framework has been open-sourced *does* provide a benefit to TrifleJS in that it makes it *easier to understand* how the [WebBrowser](http://referencesource.microsoft.com/#System.Windows.Forms/winforms/Managed/System/WinForms/WebBrowser.cs,master) class works under the hood. But its does not magically change things overnight.
 
