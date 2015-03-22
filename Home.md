@@ -96,4 +96,4 @@ Internet Explorer runs as a compartmentalised process.
 
 Your scripts will be executed in the V8 engine which in turn controls all running instances of Internet Explorer. You can execute JavaScript inside any those instances by using `page.evaluate(function)`. Any function called in this way will be executed inside the JavaScript context of an individual IE page and return results to the main V8 context.
 
-This also means that TrifleJS supports and/or Chakra or JScript, depending on the IE version you are currently running.
+This also means that TrifleJS supports Chakra and/or JScript, depending on the IE version you are currently running.
